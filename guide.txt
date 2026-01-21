@@ -1,0 +1,2 @@
+To run the program open the .exe file 
+if you tried to compile it remember to use QT studio and delete CMakeLists.txt.user and CMakeCache.txt and CMakeCache.txt.prev and .ninja_log

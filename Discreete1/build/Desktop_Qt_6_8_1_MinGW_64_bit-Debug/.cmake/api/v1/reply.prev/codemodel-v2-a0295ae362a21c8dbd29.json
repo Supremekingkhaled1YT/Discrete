@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-4e2e987c0fb3fbf51d5c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Discreete",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Discreete::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Discreete-Debug-a816f85dfdefa669a0ff.json",
+					"name" : "Discreete",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Discreete_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Discreete_autogen-Debug-00b2f2b65c1740680b5d.json",
+					"name" : "Discreete_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Discreete_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Discreete_autogen_timestamp_deps-Debug-1fc14d219e1ed4794096.json",
+					"name" : "Discreete_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/Discreete_Finale_forrealreal/DiscreeteProject/DiscreeteProject/Discreete/Discrete/Discrete/Discreete1/build/Desktop_Qt_6_8_1_MinGW_64_bit-Debug",
+		"source" : "D:/Discreete_Finale_forrealreal/DiscreeteProject/DiscreeteProject/Discreete/Discrete/Discrete/Discreete1"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
